@@ -1,0 +1,21 @@
+{
+  "type": "explainer",
+  "title": "Why the Roman Empire actually fell",
+  "voice": "af_heart",
+  "background": "minecraft",
+  "caption_style": "tiktok_bold_center",
+  "beats": [
+    {
+      "text": "The Roman Empire didn't fall in a day.",
+      "broll_prompt": "roman colosseum"
+    },
+    {
+      "text": "Inflation, plagues, and corruption ate it from the inside.",
+      "broll_prompt": "ancient coins"
+    },
+    {
+      "text": "By the time Odoacer arrived, the lights had already gone out.",
+      "broll_prompt": "medieval ruins"
+    }
+  ]
+}
